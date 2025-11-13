@@ -1,20 +1,79 @@
-/* TODO */
-
 /* Reset CSS */
 /* Universal selector (*) targets every element (regardless tag, class, ID) */
+*{
+    margin: 0;
+    padding: 0;
+}
 
+html{
+    box-sizing: border-box;
+    font-size: 16px
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff ;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.container{
+    display: grid;
+    grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end]; /*start to center to end*/
+    grid-template-rows: repeat(6, min-content);
+}
 /* TODO */
-
-/** Start of Desktop Section **/
+/**start of Desktop Section**/
 /** ************************ **/
-
 /* Set up the navbar for the desktop */
+nav{
+    display: flex  ;
+    grid-column: full-start / full-end; /* IMPORTANT: navbar uses 1fr of the screen */
+    justify-content: space-between;
+    height: 4rem; /*16px x 4 = 64px */
+}
 
+/*Set up logo styles */
+.logo{
+    margin-left: 1.5rem;
+    display: flex ;
+}
 
-/* Set up logo styles */
+.logoname{
+    transform: uppercase;
+}
 
+.logoname-bold{
+    font-weight: bold;
+    color:#484848
+}
 
-/* Set up navigation links' styles */
+.logoname-light{
+    font-weight: lighter;
+    color: #aaa;
+}
+/*Set up navigation links' styles */
+nav ul{
+    list-style: none ;
+    display: flex;
+    align-items: center;  /* TODO: to confirm the alignment */
+}
+nav ul li{
+    padding-right: 1rem ;
+}
+
+nav ul li:last-child{
+    padding-right: 1.5rem ;
+}
+
+nav > a{
+    display: flex ;
+    align-items: center ;
+}
+ 
+
 
 
 /* Set up header area */
