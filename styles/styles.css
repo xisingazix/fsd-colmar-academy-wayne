@@ -19,6 +19,7 @@ a{
     text-decoration: none;
     color: inherit;
 }
+
 .container{
     display: grid;
     grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end]; /*start to center to end*/
@@ -29,7 +30,7 @@ a{
 /** ************************ **/
 /* Set up the navbar for the desktop */
 nav{
-    display: flex  ;
+    display: flex;
     grid-column: full-start / full-end; /* IMPORTANT: navbar uses 1fr of the screen */
     justify-content: space-between;
     height: 4rem; /*16px x 4 = 64px */
@@ -38,11 +39,11 @@ nav{
 /*Set up logo styles */
 .logo{
     margin-left: 1.5rem;
-    display: flex ;
+    height: 3rem;
 }
 
 .logoname{
-    transform: uppercase;
+    text-transform: uppercase;
 }
 
 .logoname-bold{
@@ -72,22 +73,155 @@ nav > a{
     display: flex ;
     align-items: center ;
 }
- 
-
-
-
 /* Set up header area */
 
+header{
+    display: flex;
+    align-items: center; /*veritical alignment*/
+    justify-content: center; /*horizontal alignment*/
+    background-color: #d8d8d8;
+}
+
+.imagecontainer{
+    padding: 2rem 1.5rem 2rem 1.5rem; /*top right bottom left*/
+}
+
+header >img{
+    max-width: 100%;
+    height: auto;
+}
+
+header >div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 18rem;
+    padding: 0 1.5rem;
+}
+header >div >h1{
+    font-size: x-large;
+}
+
+header >div >h2{
+    font-size: large;
+}
+
+header >div > a {
+    background-color: #484848;
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0; /* t&b 8px*/
+    text-align: center;
+}
 
 /* hover effect for call to action link */
 
+header >div > a:hover{
+    color: rgb(255 ,255 ,255, 0.5);
+    background-color: rgba(72, 72, 72,0.5);
+}
 
 /* Set up practice section */
+.practice{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+.practice > .practice-text{
+    padding: 0 1.5rem;
+}
 
+.practice > .practice-text > h1{
+    font-size: x-large;
+    margin: 2rem 0 1.5rem 0 ; /* top32px 0 btm24px 0*/
+}
 
+.practice > .practice-text > p{
+    font-size: small;
+    font-weight: lighter;
+}
+
+.practice > .practice-text > p > span{
+    display: block;
+    padding: 2rem 0;
+}
+
+.practice > .imagecontainer > img{
+    max-width: 100%;
+    height: auto;
+}
+
+/*set up events section*/
+.events{
+    display: grid;
+    grid-template-rows: repeat(3,min-content);
+    border-left: 1px solid #e7e7e7;
+}
+
+.events .event-block{
+    display: grid;
+    grid-template-columns: 0.35fr 0.65fr;
+    border-top: 1px solid #e7e7e7;
+    border-bottom: 1px solid #e7e7e7;
+    align-items: center;
+}
+
+.events .event-block:last-child {
+    background-color: #d8d8d8;
+}
+.events > .event-block >img{
+    max-width: 100%;
+    height: auto;
+    margin: 1rem;
+}
+.events> .event-block:first-child >img{
+    margin-top: 2rem;
+}
+
+.events > .event-block > .event-text > h3{
+    font-size: medium;
+}
+
+.events > .event-block > .event-text{
+    margin: 2rem;
+}
+.events > .event-block > .event-text > p, 
+.events > .event-block > .event-text > a{
+    font-size: small;
+}
+
+.events > .event-block > .event-text > a:link{
+    color: #3434c6;
+}
+
+.events > .event-block > .event-text > p{
+    margin: 0.5rem 0;
+}
+/*End of Events*/
+footer{
+    grid-column: full-start / full-end;
+    display: flex;
+    flex-direction: row;
+    font-size: smaller;
+    border-top: 1px solid #e7e7e7;
+    justify-content: space-between;
+    padding: 1rem 0 2rem 0; /*top right btm left */
+    color: #8d8d8d;
+}
+footer > p{
+    padding-left: 1.5rem;
+}
+footer > ul{
+    list-style: none;
+    display: flex;
+}
+footer > ul >li{
+    margin: 1rem;
+}
+footer > ul >li:last-child{
+    margin-right: 1.5rem;
+}
 /* Hide events mobile */
-
-
 /** ********************** **/
 /** End of Desktop Section **/
 
