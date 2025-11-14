@@ -25,6 +25,7 @@ a{
     grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end]; /*start to center to end*/
     grid-template-rows: repeat(6, min-content);
 }
+
 /* TODO */
 /**start of Desktop Section**/
 /** ************************ **/
@@ -55,12 +56,14 @@ nav{
     font-weight: lighter;
     color: #aaa;
 }
+
 /*Set up navigation links' styles */
 nav ul{
     list-style: none ;
     display: flex;
     align-items: center;  /* TODO: to confirm the alignment */
 }
+
 nav ul li{
     padding-right: 1rem ;
 }
@@ -98,6 +101,7 @@ header >div{
     height: 18rem;
     padding: 0 1.5rem;
 }
+
 header >div >h1{
     font-size: x-large;
 }
@@ -127,6 +131,7 @@ header >div > a:hover{
     justify-content: flex-start;
     flex-direction: column;
 }
+
 .practice > .practice-text{
     padding: 0 1.5rem;
 }
@@ -169,11 +174,13 @@ header >div > a:hover{
 .events .event-block:last-child {
     background-color: #d8d8d8;
 }
+
 .events > .event-block >img{
     max-width: 100%;
     height: auto;
     margin: 1rem;
 }
+
 .events> .event-block:first-child >img{
     margin-top: 2rem;
 }
@@ -185,6 +192,7 @@ header >div > a:hover{
 .events > .event-block > .event-text{
     margin: 2rem;
 }
+
 .events > .event-block > .event-text > p, 
 .events > .event-block > .event-text > a{
     font-size: small;
@@ -197,6 +205,7 @@ header >div > a:hover{
 .events > .event-block > .event-text > p{
     margin: 0.5rem 0;
 }
+
 /*End of Events*/
 footer{
     grid-column: full-start / full-end;
@@ -208,19 +217,24 @@ footer{
     padding: 1rem 0 2rem 0; /*top right btm left */
     color: #8d8d8d;
 }
+
 footer > p{
     padding-left: 1.5rem;
 }
+
 footer > ul{
     list-style: none;
     display: flex;
 }
+
 footer > ul >li{
     margin: 1rem;
 }
+
 footer > ul >li:last-child{
     margin-right: 1.5rem;
 }
+
 /* Hide events mobile */
 
 /** **Start of Desktop View********** **/
@@ -228,6 +242,7 @@ footer > ul >li:last-child{
 #nav-mobile, .events > .event-block > .events-img-mobile{
     display: none;
 }
+
 /** End of Desktop Section **/
 
 
@@ -238,7 +253,7 @@ footer > ul >li:last-child{
 
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
 @media screen and (max-width: 40rem ) {
-    nav, .practice, .events > .event-block > img{
+    nav, .practice, .events > .event-block > img , footer > ul{
         display: none;
     }
     
@@ -291,7 +306,7 @@ footer > ul >li:last-child{
         padding: 1rem 1rem 0rem 1rem; /* btm to 0*/
         display: flex;
         flex-direction: column;
-        border: none;
+        border: none; /* removed border,no borders between mobile events except last child */
     }
 
     .events > .event-block:first-child > img{
@@ -314,6 +329,7 @@ footer > ul >li:last-child{
     .events > .event-block > .event-text > h3{
         font-size: xx-large;
     }
+
     .events > .event-block > .event-text >p,
     .events > .event-block > .event-text >a{
         font-size: large;
@@ -323,8 +339,8 @@ footer > ul >li:last-child{
     .events .event-block:last-child {
         background-color: #fff;
         border-bottom: 1px solid #e7e7e7 ;
-    } 
-}
+    }
 
+}
 /* *********************** */
 /** End of Mobile Section **/
