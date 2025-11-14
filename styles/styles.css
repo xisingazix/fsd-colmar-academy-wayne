@@ -25,6 +25,7 @@ a{
     display: grid;
     grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end]; /*start to center to end*/
     grid-template-rows: repeat(6, min-content);
+ 
 }
 
 /* TODO */
@@ -242,14 +243,8 @@ header >div > a:hover{
 
 .learning-image{
     width: 100%;
-    height: 12.5rem;
-    /*200px*/
-    background-color: var(--light-bg-color);
+    height: auto;/*200px*/
     display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.5rem;
-    color: var(--secondary-color);
     margin-bottom: 1rem;
 }
 .learning-card .learning-image{
@@ -274,6 +269,71 @@ header >div > a:hover{
     margin-bottom: 1.5rem;
 }
 /*END OF LEARNING*/
+/*Start of Thesis*/
+.thesis-section{
+    grid-column: full-start / full-end; /*remove grid for header centering*/
+}
+
+.thesis-section > h1{
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0; /*32px top and btm*/
+}
+.thesis-section > .thesis-grid{
+    display: grid;
+    grid-template-columns: 0.6fr 0.4fr; /*overallgrid 60%left 40% right*/
+}
+
+.thesis-left{
+    margin: 0rem 1.5rem 0rem 1.5rem; /*video margin for left and right*/
+    display: block;
+}
+.thesis-left > div > h3{
+    margin-bottom: 0.5rem; /*8px in line*/
+}
+.thesis-left > div {
+    margin: 1.5rem 1.5rem 2rem 0rem; /* Top24px R24px B32px L24px */
+}
+
+.thesis-video{
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
+.thesis-right{
+    grid-template-rows: repeat(3,min-content);
+    display: grid;
+}
+
+.thesis-block{
+    grid-template-columns: 35fr 65fr; /*35%image to 65%text*/
+    display: grid;
+    align-items: center;
+}
+
+.thesis-img{
+    max-width: 100%;
+    height: auto;
+    margin: 1rem; /*16px all around*/
+}
+
+.thesis-text > p{
+    margin: 0.5rem 0;
+    font-size: small;
+}
+.thesis-text > h3{
+    margin: 0.5rem 0;
+    font-size: medium;
+}
+.thesis-block:first-child{
+    background-color: #e7e7e7;
+}
+
+.thesis-block .thesis-text{
+    margin: 2rem;
+}
+
 /*START OF FOOTER*/
 
 footer{
@@ -324,7 +384,8 @@ footer > ul >li:last-child{
 @media screen and (max-width: 40rem ) {
     nav, .practice, 
     .events > .event-block > img ,
-    .learning-image, .learning-card p, 
+    .learning-image, .learning-card p,
+    .thesis-left > div , .thesis-right,
     footer > ul{
         display: none;
     }
@@ -413,10 +474,10 @@ footer > ul >li:last-child{
         border-bottom: 1px solid #e7e7e7 ;
     }
     .learning-grid{
-        grid-template-columns: 1fr;
-        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
-        gap : 0.5rem;
-        padding: 0 1rem ;
+        grid-template-columns: 1fr;/*1column*/
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;/*6rows*/
+        gap : 0.5rem;/*8px gap*/ 
+        padding: 0 1rem ;/*16px left and right of screen */
     }
     .learning-card{
         background-color: #d8d8d8;
@@ -424,8 +485,22 @@ footer > ul >li:last-child{
         font-size: xx-large;
     }
     .course-details{
-        padding: 1rem 0 1.5rem 1rem;
+        padding: 1rem 0 1.5rem 1rem;/*top right btm left*/
         margin: 0 0;
+    }
+    .thesis-section > h1{
+        padding-bottom: 1rem;/*16px to header*/
+    }
+    .thesis-section > .thesis-grid{
+        display: block; /*ignore grid*/
+        margin-bottom: 1.5rem;/*24px from footer */
+    }
+    .thesis-left,
+    .thesis-left > div {
+        margin: 0 0; /*remove all text margins*/
+    }
+    footer{
+        border:none; /*remove footer border*/
     }
 }
 /* *********************** */
