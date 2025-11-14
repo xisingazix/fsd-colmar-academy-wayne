@@ -222,7 +222,12 @@ footer > ul >li:last-child{
     margin-right: 1.5rem;
 }
 /* Hide events mobile */
-/** ********************** **/
+
+/** **Start of Desktop View********** **/
+/*Hide nav-mobile */
+#nav-mobile, .events > .event-block > .events-img-mobile{
+    display: none;
+}
 /** End of Desktop Section **/
 
 
@@ -233,8 +238,92 @@ footer > ul >li:last-child{
 
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
 @media screen and (max-width: 40rem ) {
+    nav, .practice, .events > .event-block > img{
+        display: none;
+    }
     
+    #nav-mobile{
+        justify-content: space-around;
+        display: flex; /* align horizontally */
+        align-items: center;
+        height: 4rem; /*64px*/
+        grid-template-columns: full-start / full-end;
+    }
 
+    header{
+        display: grid;
+        grid-column: full-start/ full-end;
+    }
+
+    .imagecontainer{
+        padding: 0;
+    }
+    
+    header > div{
+        display: block;
+        width: auto;
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    header > div > h1{
+        padding: 0rem 0 2rem 0rem; /* top0 as topmargin32px left is set to 0px */
+        font-size: 3rem;
+    }
+
+    header > div > h2{
+        font-size: x-large;
+        font-weight: normal;
+        padding-bottom: 1.5rem;
+    }
+    header > div > a{
+        opacity: 0.5;
+        color: white;
+    }
+
+    .events{
+        display: grid;
+        grid-column: full-start/full-end;
+        
+    }
+
+    .events > .event-block{
+        padding: 1rem 1rem 0rem 1rem; /* btm to 0*/
+        display: flex;
+        flex-direction: column;
+        border: none;
+    }
+
+    .events > .event-block:first-child > img{
+        margin-top: 0; /*remove desktop mode 2rem*/
+       
+    }
+
+    .events > .event-block > .events-img-mobile{
+        display: block;
+        
+    }
+
+    .events > .event-block > .event-text{
+        width: 100%;    /*shift the text to left of box */
+        height: auto;
+        padding-left: 1rem; /*shift text 1rem to right */
+        margin-top: 1rem; /*adjust margin frm2rem to 1 rem, total 2rem between text and img(1rem frm img)*/
+    }
+
+    .events > .event-block > .event-text > h3{
+        font-size: xx-large;
+    }
+    .events > .event-block > .event-text >p,
+    .events > .event-block > .event-text >a{
+        font-size: large;
+        font-weight: lighter;
+    }
+
+    .events .event-block:last-child {
+        background-color: #fff;
+        border-bottom: 1px solid #e7e7e7 ;
+    } 
 }
 
 /* *********************** */

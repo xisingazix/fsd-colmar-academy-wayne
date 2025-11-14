@@ -2,9 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <!-- TODO -->
     <!-- The meta tag sets the page's viewport to be mobile-friendly -->
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colmar Academy</title>
     <!-- TODO -->
     <!-- Incorporate external css styles here -->
@@ -29,10 +28,15 @@
                 <li><a href="#">Sign-in</a></li>
         </a>
     </nav>
-
     <!-- End of Navbar -->
-
-
+    <!--Start of Navbar for Mobile-->
+    <nav id="nav-mobile">
+        <a href="#" class=""><img src="assets/images/ic-logo.svg" alt="Mobile Logo Home"></a>
+        <a href="#" class=""><img src="assets/images/ic-on-campus.svg" alt="Mobile Logo on Campus"></a>
+        <a href="#" class=""><img src="assets/images/ic-online.svg" alt="Mobile Logo Online"></a>
+        <a href="#" class=""><img src="assets/images/ic-login.svg" alt="Mobile Logo ic-login"></a>
+    </nav>
+    <!--End of Navbar for mobile-->
     <!-- TODO -->
     <!-- 2.  Start of header -->
     <!--left of header-->
@@ -47,7 +51,7 @@
             <!--Heading 2-->
             <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
             <!--CTA button-->
-            <a href="#">Start header</a>
+            <a href="#">Start here</a>
         </div>
     </header>
     <!-- End of header -->
@@ -73,6 +77,7 @@
         <!--three event blocks in a single row-->
         <div class="event-block">
             <img src="assets/images/information-orientation.jpg" alt="Orientation">
+            <img class="events-img-mobile" src="assets/images/information-orientation-mobile.jpg" alt="Orientation">
             <div class="event-text">
                 <h3>Orientation Date</h3>
                 <p>Tue 10/11 & Wed 10/12: 8pm-3pm</p>
@@ -81,6 +86,7 @@
         </div>
         <div class="event-block">
             <img src="assets/images/information-campus.jpg" alt="Guest Lecture">
+            <img class="events-img-mobile" src="assets/images/information-campus-mobile.jpg" alt="Guest Lecture">
             <div class="event-text">
                 <h3>Our campus</h3>
                 <p>Find which campus is close by you</p>
@@ -89,6 +95,7 @@
         </div>
         <div class="event-block">
             <img src="assets/images/information-guest-lecture.jpg" alt="Orientation">
+            <img class="events-img-mobile" src="assets/images/information-guest-lecture-mobile.jpg" alt="Orientation">
             <div class="event-text">
                 <h3>Our Guest lecture</h3>
                 <p>Join a keynote with Oliver Sack about music in medical treatment</p>
